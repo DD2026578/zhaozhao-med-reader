@@ -1,0 +1,94 @@
+{
+ "books": [
+  {
+   "id": "b01",
+   "title": "实践技能操作指南",
+   "edition": "2026版",
+   "category": "实践技能",
+   "pages": 490,
+   "cover": "img/covers/b01.webp",
+   "pinyin": "shijian jineng caozuo zhinan"
+  },
+  {
+   "id": "b02",
+   "title": "实践技能操作核心考点背诵版",
+   "edition": "2026版",
+   "category": "实践技能",
+   "pages": 102,
+   "cover": "img/covers/b02.webp",
+   "pinyin": "shijian jineng hexin kaodian beisong"
+  },
+  {
+   "id": "b03",
+   "title": "笔试重难点精析",
+   "edition": "2026版",
+   "category": "笔试教材",
+   "pages": 1634,
+   "cover": "img/covers/b03.webp",
+   "pinyin": "bishi zhongnandian jingxi"
+  },
+  {
+   "id": "b04",
+   "title": "昭昭随堂手绘笔记",
+   "edition": "2025-2026",
+   "category": "笔试教材",
+   "pages": 704,
+   "cover": "img/covers/b04.webp",
+   "pinyin": "suishu shouhui biji"
+  },
+  {
+   "id": "b05",
+   "title": "笔试核心考点背诵版",
+   "edition": "2026版",
+   "category": "笔试背诵",
+   "pages": 518,
+   "cover": "img/covers/b05.webp",
+   "pinyin": "bishi hexin kaodian beisong"
+  },
+  {
+   "id": "b06",
+   "title": "题眼狂背",
+   "edition": "2026版",
+   "category": "笔试背诵",
+   "pages": 300,
+   "cover": "img/covers/b06.webp",
+   "pinyin": "tiyan kuangbei"
+  },
+  {
+   "id": "b07a",
+   "title": "精选真题考点精析 · 试题分册",
+   "edition": "2026版",
+   "category": "真题",
+   "pages": 460,
+   "cover": "img/covers/b07a.webp",
+   "pinyin": "jingxuan zhenti shiti fenci"
+  },
+  {
+   "id": "b07b",
+   "title": "精选真题考点精析 · 解析分册",
+   "edition": "2026版",
+   "category": "真题",
+   "pages": 620,
+   "cover": "img/covers/b07b.webp",
+   "pinyin": "jingxuan zhenti jiexi fenci"
+  },
+  {
+   "id": "b08",
+   "title": "临床执业医师最后冲刺5套卷及精析",
+   "edition": "2026版",
+   "category": "模拟冲刺",
+   "pages": 512,
+   "cover": "img/covers/b08.webp",
+   "pinyin": "linchuang zhiye yishi 5 tao juan"
+  },
+  {
+   "id": "b09",
+   "title": "临床执业助理医师最后冲刺5套卷及精析",
+   "edition": "2026版",
+   "category": "模拟冲刺",
+   "pages": 292,
+   "cover": "img/covers/b09.webp",
+   "pinyin": "linchuang zhiye zhuli yishi 5 tao juan"
+  }
+ ]
+}
